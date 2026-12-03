@@ -1,6 +1,6 @@
 cask "airtap" do
-  version "0.5.0"
-  sha256 "ae3f7e9ee00cbf1ebe19f7e953576d521dea8f4428744c25f7d074077e37da4e"
+  version "0.5.1"
+  sha256 "c6b7fae87986c1a80c5b0afe0bda56e506c31311e4d62a0f6f20aae2b703c6aa"
 
   url "https://github.com/hugoh/airtap/releases/download/v#{version}/Airtap-#{version}.zip"
   name "Airtap"
