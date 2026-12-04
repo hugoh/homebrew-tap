@@ -5,20 +5,20 @@
 class Hrd < Formula
   desc "Multi-repo manager for git and jj with parallel execution and live status"
   homepage "https://github.com/hugoh/hrd"
-  version "1.12.1"
+  version "1.12.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hugoh/hrd/releases/download/v1.12.1/hrd_1.12.1_darwin_amd64.tar.gz"
-      sha256 "c0c2c49b617419a51938998bbdd75e31d276a44b56848c9d3bcca743929ee794"
+      url "https://github.com/hugoh/hrd/releases/download/v1.12.2/hrd_1.12.2_darwin_amd64.tar.gz"
+      sha256 "c57ded09afa54de2793c6a99633fb8bb90316673b219c2258e0a0f8ac2d3f7f0"
 
       define_method(:install) do
         bin.install "hrd"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hugoh/hrd/releases/download/v1.12.1/hrd_1.12.1_darwin_arm64.tar.gz"
-      sha256 "05d9e6041d3601308bcbac27fd3af092cc207c0108b53031a3d283ccefbdb9ae"
+      url "https://github.com/hugoh/hrd/releases/download/v1.12.2/hrd_1.12.2_darwin_arm64.tar.gz"
+      sha256 "50042f6488ef8646c3127e6322e89fc554fedbecb3813b70c0cb7df3e0a577eb"
 
       define_method(:install) do
         bin.install "hrd"
@@ -28,22 +28,22 @@ class Hrd < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/hrd/releases/download/v1.12.1/hrd_1.12.1_linux_amd64.tar.gz"
-      sha256 "ef0a34fef07eda3cea9470c8ae38022879a8da52de4594eb00896b309bde8c64"
+      url "https://github.com/hugoh/hrd/releases/download/v1.12.2/hrd_1.12.2_linux_amd64.tar.gz"
+      sha256 "4feae00cc5d025e2cb1d1d4f598df78b7f3707f8da0b22a1d1f933fdb432b1f1"
       define_method(:install) do
         bin.install "hrd"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/hrd/releases/download/v1.12.1/hrd_1.12.1_linux_armv6.tar.gz"
-      sha256 "708f8f7b0576317df99171645e2eb21ea36d017cdf781743bafa447f3b67c4a5"
+      url "https://github.com/hugoh/hrd/releases/download/v1.12.2/hrd_1.12.2_linux_armv6.tar.gz"
+      sha256 "2d38c6d8f4313bded3c57373a1b00c6d340b037c656ca83b84fc1651ca150d4d"
       define_method(:install) do
         bin.install "hrd"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/hrd/releases/download/v1.12.1/hrd_1.12.1_linux_arm64.tar.gz"
-      sha256 "b8dca74d744fcd42edbe588f3a497e73eda3cea95c11926daf17cc9f7aab718e"
+      url "https://github.com/hugoh/hrd/releases/download/v1.12.2/hrd_1.12.2_linux_arm64.tar.gz"
+      sha256 "37b8b20bb597187f6fec136b414a880cbc23303adcff7dd139b7ca66306b577e"
       define_method(:install) do
         bin.install "hrd"
       end
