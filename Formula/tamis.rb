@@ -5,7 +5,7 @@
 class Tamis < Formula
   desc "A second-opinion spam filter and mail sorter for remote mailboxes"
   homepage "https://github.com/hugoh/tamis"
-  version "0.24.13"
+  version "0.24.15"
   license "AGPL-3.0-only"
 
   livecheck do
@@ -16,23 +16,23 @@ class Tamis < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/hugoh/tamis/releases/download/v0.24.13/tamis_0.24.13_darwin_arm64.tar.gz"
-      sha256 "bd2e07824f26eeaeea3533b970a2fcad0fe98c88b936bdd0b0c0fdca2669c51b"
+      url "https://github.com/hugoh/tamis/releases/download/v0.24.15/tamis_0.24.15_darwin_arm64.tar.gz"
+      sha256 "e2296382f90445329569d69cf0c6e1db98c1b9e47b49c24b37c915c0ce6bb53e"
     end
     on_intel do
-      url "https://github.com/hugoh/tamis/releases/download/v0.24.13/tamis_0.24.13_darwin_arm64.tar.gz"
-      sha256 "bd2e07824f26eeaeea3533b970a2fcad0fe98c88b936bdd0b0c0fdca2669c51b"
+      url "https://github.com/hugoh/tamis/releases/download/v0.24.15/tamis_0.24.15_darwin_arm64.tar.gz"
+      sha256 "e2296382f90445329569d69cf0c6e1db98c1b9e47b49c24b37c915c0ce6bb53e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/hugoh/tamis/releases/download/v0.24.13/tamis_0.24.13_linux_arm64.tar.gz"
-      sha256 "c308f499bf02632e67b51dcc6a1b0cd37a049a884cbeb05bce7f5058ee57832e"
+      url "https://github.com/hugoh/tamis/releases/download/v0.24.15/tamis_0.24.15_linux_arm64.tar.gz"
+      sha256 "665e2cfe118e1835ab86f895bb95b2c2a6a368bc78b39ba3a6e23267b3c3dcba"
     end
     on_intel do
-      url "https://github.com/hugoh/tamis/releases/download/v0.24.13/tamis_0.24.13_linux_amd64.tar.gz"
-      sha256 "9207f20f1bf7a27d9e5a0f5cc6518c7bf6daedf2395114811733549f460623fd"
+      url "https://github.com/hugoh/tamis/releases/download/v0.24.15/tamis_0.24.15_linux_amd64.tar.gz"
+      sha256 "32a8272ac58f48039949878546acfd45d01cb5405969a5bbddcbdcbc35fdd94a"
     end
   end
 
