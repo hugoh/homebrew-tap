@@ -1,6 +1,6 @@
 cask "netcheck" do
-  version "0.8.0"
-  sha256 "1a59403a773df53a3aeeb6153c3ee47c1e48b1733af483538155c1ec988c67ce"
+  version "0.8.1"
+  sha256 "a6afbdb026016667ea25dc08c8ae297c56d964ce38063cc01352a3bb0efccd0b"
 
   url "https://github.com/hugoh/netcheck/releases/download/v#{version}/NetCheck-#{version}.zip"
   name "NetCheck"
