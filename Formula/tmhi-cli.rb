@@ -5,20 +5,20 @@
 class TmhiCli < Formula
   desc "CLI for managing T-Mobile Home Internet gateway and signal monitoring"
   homepage "https://github.com/hugoh/tmhi-cli"
-  version "1.9.23"
+  version "1.9.24"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.23/tmhi-cli_1.9.23_darwin_amd64.tar.gz"
-      sha256 "7bf559c1b9c3e3754debb7c508187220785bb6e15b81b7c8cb137782d8de1841"
+      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.24/tmhi-cli_1.9.24_darwin_amd64.tar.gz"
+      sha256 "045af81684d1986ae6e6cc3753b1bb543811052b5bb47e04487748e2b13aa4dd"
 
       define_method(:install) do
         bin.install "tmhi-cli"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.23/tmhi-cli_1.9.23_darwin_arm64.tar.gz"
-      sha256 "4cd621192f0d640e0a80272356ae0f828ec8dfb54f217268019318ef24122791"
+      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.24/tmhi-cli_1.9.24_darwin_arm64.tar.gz"
+      sha256 "f0b1ed3438d3fec31e6b6c66a92c849243b28719ea34696302d5bb87c8cdf0f6"
 
       define_method(:install) do
         bin.install "tmhi-cli"
@@ -28,22 +28,22 @@ class TmhiCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.23/tmhi-cli_1.9.23_linux_amd64.tar.gz"
-      sha256 "bc8e8dfaab1874b4f01621f27aa781c2dba0bfd904b9ed4f7d2207b21f980af0"
+      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.24/tmhi-cli_1.9.24_linux_amd64.tar.gz"
+      sha256 "fe3aff3de3f8a647844662046ffb119c4fd6cec2d8a8a7d62c9a94b204ef2a9c"
       define_method(:install) do
         bin.install "tmhi-cli"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.23/tmhi-cli_1.9.23_linux_armv6.tar.gz"
-      sha256 "7aa3a4d1bdc06be7e5dcd85bf6ec59a4baa40296eb35ae27b18434845f401e16"
+      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.24/tmhi-cli_1.9.24_linux_armv6.tar.gz"
+      sha256 "d88d0b438bf81aeb40342aba416641a5eb5f4c9c401c4aa3c0e497de9159a948"
       define_method(:install) do
         bin.install "tmhi-cli"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.23/tmhi-cli_1.9.23_linux_arm64.tar.gz"
-      sha256 "d3c33690d7c7cdf6d8bc100e738e9512c6b2c985d058b52615e7766556d81cdf"
+      url "https://github.com/hugoh/tmhi-cli/releases/download/v1.9.24/tmhi-cli_1.9.24_linux_arm64.tar.gz"
+      sha256 "ae0f7e06558f25735da37eff23dceac39ca383425d56b63089bfa60836e08b6e"
       define_method(:install) do
         bin.install "tmhi-cli"
       end
