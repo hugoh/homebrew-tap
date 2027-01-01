@@ -5,20 +5,20 @@
 class JjTrim < Formula
   desc "Clean up merged bookmarks and abandoned anonymous commits in jj repositories"
   homepage "https://github.com/hugoh/jj-trim"
-  version "0.5.5"
+  version "0.5.6"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.5/jj-trim_0.5.5_darwin_amd64.tar.gz"
-      sha256 "633ea916fb1a98a144ed622d0b52ad478012396003179d836e833d67919d96a8"
+      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.6/jj-trim_0.5.6_darwin_amd64.tar.gz"
+      sha256 "3bb815fe5d29f16d585909c5ee0f31a66936fbdae6fc9a298cd3e7088bd78dfd"
 
       define_method(:install) do
         bin.install "jj-trim"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.5/jj-trim_0.5.5_darwin_arm64.tar.gz"
-      sha256 "506095ed530ac606be458e9b34b387b43889144dc9d8b1bc2672cc7d78b5ff22"
+      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.6/jj-trim_0.5.6_darwin_arm64.tar.gz"
+      sha256 "5fb719f153da2c4350ae6e44234f804c326882e74d22f0969c7dc2a68e8644b9"
 
       define_method(:install) do
         bin.install "jj-trim"
@@ -28,22 +28,22 @@ class JjTrim < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.5/jj-trim_0.5.5_linux_amd64.tar.gz"
-      sha256 "2f11729c31150bdae5b3aacfded62f9c194f71d491dc011e9cc7d8d74566a5e8"
+      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.6/jj-trim_0.5.6_linux_amd64.tar.gz"
+      sha256 "ba0fa9012697b1d1f70b2efd79bc88a7699495eab3a5c1a0d40d4913872be3ad"
       define_method(:install) do
         bin.install "jj-trim"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.5/jj-trim_0.5.5_linux_armv6.tar.gz"
-      sha256 "9389b5adf9c6c7927f016cc82e59056d33ad36e08d58475e01ec93af6fdb5b86"
+      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.6/jj-trim_0.5.6_linux_armv6.tar.gz"
+      sha256 "a1eff656082ec0991b47665ead7bccff57642349633b738b62b6e5cccef04306"
       define_method(:install) do
         bin.install "jj-trim"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.5/jj-trim_0.5.5_linux_arm64.tar.gz"
-      sha256 "2ca20a88309352fa5dad6b667abd297111c195d8519682840d59833fcde0782c"
+      url "https://github.com/hugoh/jj-trim/releases/download/v0.5.6/jj-trim_0.5.6_linux_arm64.tar.gz"
+      sha256 "21cd653cfcb06fa655fb5558e1d455556d772e90d74af0aed061f5206eeca056"
       define_method(:install) do
         bin.install "jj-trim"
       end
