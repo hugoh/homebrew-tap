@@ -36,7 +36,7 @@ jobs:
           permission-pull-requests: write
           permission-workflows: write
       - name: Update stale auto-merge PRs
-        uses: hugoh/gh-workflows/automerge-keep-fresh@a685ca182ddd031c5e2855e0d4d0a806725a365f # v1.50.2
+        uses: hugoh/gh-workflows/automerge-keep-fresh@604384c62d85740168d7f96628d99eb33357367f # v1.58.3
         with:
           pull-request-number: ${{ github.event.pull_request.number }}
         env:
